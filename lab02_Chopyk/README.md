@@ -1,11 +1,11 @@
 # Laboratory Work #2
 
-**Ministry of Education and Science of Ukraine**
-**Uzhhorod National University**
+**Ministry of Education and Science of Ukraine**\
+**Uzhhorod National University**\
 Faculty of Engineering and Technology, Department of Computer Systems and Networks
 
-**Report** on laboratory work #2, course "System-on-Chip Programming"
-Student: **Artur Chopyk**, 4th year, specialty 123 "Computer Engineering"
+**Report** on laboratory work #2, course "System-on-Chip Programming"\
+Student: **Artur Chopyk**, 4th year, specialty 123 "Computer Engineering"\
 Uzhhorod – 2026
 
 ---
