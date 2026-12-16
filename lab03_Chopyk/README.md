@@ -8,6 +8,8 @@ Faculty of Engineering and Technology, Department of Computer Systems and Networ
 Student: **Artur Chopyk**, 4th year, specialty 123 "Computer Engineering"\
 Uzhhorod – 2026
 
+📄 **Full report (PDF, Ukrainian):** [Lab3_Report_Chopyk.pdf](Lab3_Report_Chopyk.pdf)
+
 ---
 
 ## Topic
