@@ -1,0 +1,17 @@
+# PSoC Creator: files generated automatically during build
+Generated_Source/
+codegentemp/
+CortexM0/
+CortexM3/
+Export/
+*.cyfit
+*.rpt
+*.svd
+*.hex
+*.elf
+*.map
+*.cycdx
+*_timing.html
+*.cyprj.*
+*.cywrk.*
+*.bak
