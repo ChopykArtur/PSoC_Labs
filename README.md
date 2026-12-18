@@ -29,6 +29,7 @@ PSoC_Labs/
 ├── lab02_Chopyk/            ← laboratory work #2
 ├── lab03_Chopyk/            ← laboratory work #3
 ├── .gitignore
+├── PSoC_Labs.cywrk         ← PSoC Creator workspace with all labs
 └── README.md                ← this file
 ```
 
@@ -47,6 +48,7 @@ PSoC_Labs/
    git clone https://github.com/<your-account>/PSoC_Labs.git
    ```
 3. In PSoC Creator choose **File → Open → Project/Workspace…** and open
+   `PSoC_Labs.cywrk` (all three labs at once) or a single project
    `labXX_Chopyk/Lab_X.cydsn/Lab_X.cyprj`.
 4. Run **Build → Build Lab_X** (Shift+F6). PSoC Creator regenerates all
    files in `Generated_Source/` (they are not stored in Git).
